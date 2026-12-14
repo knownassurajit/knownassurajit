@@ -79,8 +79,8 @@
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
-| **[rebyld ↗](https://github.com/knownassurajit/rebyld)** | Experimental rebuild / tooling project. | HTML | 0 |
 | **[void ↗](https://github.com/knownassurajit/void)** | Lightweight Kotlin utility library — operators and Android boilerplate reduction. | JavaScript | 0 |
+| **[rebyld ↗](https://github.com/knownassurajit/rebyld)** | Experimental rebuild / tooling project. | HTML | 0 |
 | **[impstr ↗](https://play.google.com/store/apps/details?id=com.game.impstr)** | Fast-paced physics-based Android action game with custom canvas loops. | Kotlin | 0 |
 | **[dvide ↗](https://github.com/knownassurajit/dvide)** | Kotlin project exploring structured UI and tooling. | JavaScript | 0 |
 | **[tunr ↗](https://github.com/knownassurajit/tunr)** | — | Kotlin | 0 |
@@ -141,11 +141,11 @@ Recent activity, refreshed every 12 hours via the GitHub API:
 
 <!-- CONTRIB_START -->
 <ul>
+  <li><b>Dec 12, 2026</b> &nbsp;Pushed to <code>develop</code> on <b>rebyld</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/rebyld'>repo</a></li>
   <li><b>Dec 12, 2026</b> &nbsp;Pushed to <code>main</code> on <b>rebyld</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/rebyld'>repo</a></li>
   <li><b>Dec 12, 2026</b> &nbsp;Pushed to <code>develop</code> on <b>rebyld</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/rebyld'>repo</a></li>
   <li><b>Dec 10, 2026</b> &nbsp;Pushed to <code>feature/crossfit-llm-profiling</code> on <b>rebyld</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/rebyld'>repo</a></li>
   <li><b>Nov 15, 2026</b> &nbsp;Created branch in <b>void</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/void'>repo</a></li>
-  <li><b>Nov 15, 2026</b> &nbsp;Pushed to <code>feature/crossfit-llm-profiling</code> on <b>rebyld</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/rebyld'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
