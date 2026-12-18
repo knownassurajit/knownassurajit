@@ -85,6 +85,7 @@
 | **[dvide ↗](https://github.com/knownassurajit/dvide)** | Kotlin project exploring structured UI and tooling. | JavaScript | 0 |
 | **[tunr ↗](https://github.com/knownassurajit/tunr)** | — | Kotlin | 0 |
 | **[clndr ↗](https://github.com/knownassurajit/clndr)** | Calendar utility built in Kotlin. | Kotlin | 0 |
+| **[privacy-policies ↗](https://github.com/knownassurajit/privacy-policies)** | — | — | 0 |
 | **[limit-order-book ↗](https://github.com/knownassurajit/limit-order-book)** | Limit order book engine with matching and quantity checks. | C++ | 3 |
 | **[calculator-application ↗](https://github.com/knownassurajit/calculator-application)** | High-performance calculator written in C++. | C++ | 1 |
 | **[Editor.io ↗](https://code-web.vercel.app/)** | Online HTML/CSS/JS + Markdown editor. | — | 0 |
