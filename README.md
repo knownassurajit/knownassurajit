@@ -79,13 +79,12 @@
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
-| **[void ↗](https://github.com/knownassurajit/void)** | Lightweight Kotlin utility library — operators and Android boilerplate reduction. | JavaScript | 0 |
-| **[rebyld ↗](https://github.com/knownassurajit/rebyld)** | Experimental rebuild / tooling project. | HTML | 0 |
 | **[impstr ↗](https://play.google.com/store/apps/details?id=com.game.impstr)** | Fast-paced physics-based Android action game with custom canvas loops. | Kotlin | 0 |
-| **[dvide ↗](https://github.com/knownassurajit/dvide)** | Kotlin project exploring structured UI and tooling. | JavaScript | 0 |
-| **[tunr ↗](https://github.com/knownassurajit/tunr)** | — | Kotlin | 0 |
 | **[clndr ↗](https://github.com/knownassurajit/clndr)** | Calendar utility built in Kotlin. | Kotlin | 0 |
-| **[privacy-policies ↗](https://github.com/knownassurajit/privacy-policies)** | — | — | 0 |
+| **[dvide ↗](https://github.com/knownassurajit/dvide)** | Kotlin project exploring structured UI and tooling. | JavaScript | 0 |
+| **[void ↗](https://github.com/knownassurajit/void)** | Lightweight Kotlin utility library — operators and Android boilerplate reduction. | JavaScript | 0 |
+| **[tunr ↗](https://github.com/knownassurajit/tunr)** | — | Kotlin | 0 |
+| **[rebyld ↗](https://github.com/knownassurajit/rebyld)** | Experimental rebuild / tooling project. | HTML | 0 |
 | **[limit-order-book ↗](https://github.com/knownassurajit/limit-order-book)** | Limit order book engine with matching and quantity checks. | C++ | 3 |
 | **[calculator-application ↗](https://github.com/knownassurajit/calculator-application)** | High-performance calculator written in C++. | C++ | 1 |
 | **[Editor.io ↗](https://code-web.vercel.app/)** | Online HTML/CSS/JS + Markdown editor. | — | 0 |
@@ -142,11 +141,11 @@ Recent activity, refreshed every 12 hours via the GitHub API:
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 14, 2026</b> &nbsp;Pushed to <code>develop</code> on <b>void</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/void'>repo</a></li>
-  <li><b>Dec 12, 2026</b> &nbsp;Pushed to <code>develop</code> on <b>rebyld</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/rebyld'>repo</a></li>
-  <li><b>Dec 12, 2026</b> &nbsp;Pushed to <code>main</code> on <b>rebyld</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/rebyld'>repo</a></li>
-  <li><b>Dec 12, 2026</b> &nbsp;Pushed to <code>develop</code> on <b>rebyld</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/rebyld'>repo</a></li>
-  <li><b>Dec 10, 2026</b> &nbsp;Pushed to <code>feature/crossfit-llm-profiling</code> on <b>rebyld</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/rebyld'>repo</a></li>
+  <li><b>Dec 18, 2026</b> &nbsp;Created branch in <b>void</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/void'>repo</a></li>
+  <li><b>Dec 18, 2026</b> &nbsp;Pushed to <code>develop</code> on <b>rebyld</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/rebyld'>repo</a></li>
+  <li><b>Dec 18, 2026</b> &nbsp;Merged pull request #57 in <b>impstr</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/impstr'>repo</a></li>
+  <li><b>Dec 18, 2026</b> &nbsp;Merged pull request #122 in <b>void</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/void'>repo</a></li>
+  <li><b>Dec 18, 2026</b> &nbsp;Opened pull request #57 in <b>impstr</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/impstr'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
