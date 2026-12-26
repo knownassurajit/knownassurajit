@@ -530,12 +530,12 @@ def build_heatmap_card(calendar):
 
 
 PROJECT_BLURBS = {
-    "impstr": "Fast-paced physics-based Android action game with custom canvas loops.",
-    "void": "Lightweight Kotlin utility library — operators and Android boilerplate reduction.",
+    "impstr": "Offline pass-and-play social deduction party game (Stealth Mode).",
+    "void": "Radically minimalist text-based Android launcher to cut digital noise.",
     "flora": "Minimalist plant e-commerce showcase with polished motion.",
-    "dvide": "Kotlin project exploring structured UI and tooling.",
-    "clndr": "Calendar utility built in Kotlin.",
-    "rebyld": "Experimental rebuild / tooling project.",
+    "dvide": "Cyclewise — salary-cycle personal finance tracker (on-device).",
+    "clndr": "Minimal monochrome widget-first calendar — life grid, milestones, Glance.",
+    "rebyld": "Personal performance PWA — nutrition, workouts, hydration, recovery.",
     "Editor.io": "Online HTML/CSS/JS + Markdown editor.",
     "calculator-application": "High-performance calculator written in C++.",
     "limit-order-book": "Limit order book engine with matching and quantity checks.",
