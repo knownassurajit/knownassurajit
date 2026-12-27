@@ -9,16 +9,17 @@ A curated collection of vector badges, interactive SVG banners, database-themed 
 ### 1. 🖥️ Banners & Header Illustrations
 | Asset | Dimensions | Description | Preview Path |
 | :--- | :---: | :--- | :--- |
-| [`header.svg`](file:///Users/knownassurajit/Documents/Codes/GitHub/knownassurajit/assets/header.svg) | `900 × 260` | psql interactive terminal header showcasing name, role, and organization. | `assets/header.svg` |
-| [`typing-intro.svg`](file:///Users/knownassurajit/Documents/Codes/GitHub/knownassurajit/assets/typing-intro.svg) | `600 × 50` | Animated CSS typing SVG banner displaying key professional titles. | `assets/typing-intro.svg` |
+| [`header.svg`](./header.svg) | `900 × 260` | psql interactive terminal header showcasing name, role, and organization. | `assets/header.svg` |
+| [`typing-intro.svg`](./typing-intro.svg) | `720 × 44` | Animated typing SVG banner displaying professional titles. | `assets/typing-intro.svg` |
 
 ---
 
 ### 2. 📊 Database-Themed Statistic Cards
 | Asset | Dimensions | Description | Preview Path |
 | :--- | :---: | :--- | :--- |
-| [`stat-overview.svg`](file:///Users/knownassurajit/Documents/Codes/GitHub/knownassurajit/assets/stat-overview.svg) | `900 × 220` | PostgreSQL `EXPLAIN ANALYZE` query plan card for public repositories, commits, streaks, and PRs. | `assets/stat-overview.svg` |
-| [`stat-languages.svg`](file:///Users/knownassurajit/Documents/Codes/GitHub/knownassurajit/assets/stat-languages.svg) | `900 × 230` | PostgreSQL `GROUP BY` query result chart displaying top language breakdown with custom progress indicators. | `assets/stat-languages.svg` |
+| [`stat-overview.svg`](./stat-overview.svg) | `900 × 236` | PostgreSQL `EXPLAIN ANALYZE` query plan card for public repositories, commits, streaks, and PRs. | `assets/stat-overview.svg` |
+| [`stat-languages.svg`](./stat-languages.svg) | `900 × 296` | PostgreSQL `GROUP BY` query result chart displaying top language breakdown with custom progress indicators. | `assets/stat-languages.svg` |
+| [`stat-heatmap.svg`](./stat-heatmap.svg) | `900 × 249` | Contribution calendar heatmap. | `assets/stat-heatmap.svg` |
 
 ---
 
@@ -34,7 +35,7 @@ Custom 24×24 vector icons matching the dark database aesthetic:
 ---
 
 ### 4. 🏷️ Technology & Platform Badges (`assets/badges/`)
-All technology and social platform badges reside inside the [`assets/badges/`](file:///Users/knownassurajit/Documents/Codes/GitHub/knownassurajit/assets/badges) subfolder:
+All technology and social platform badges reside inside the [`badges/`](./badges/) subfolder:
 
 #### 🔹 Data & Enterprise Engineering
 `badge-sql.svg` · `badge-oracle.svg` · `badge-postgresql.svg` · `badge-mysql.svg` · `badge-python.svg` · `badge-powerbi.svg` · `badge-tableau.svg`
