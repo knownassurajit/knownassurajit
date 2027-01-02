@@ -83,11 +83,11 @@
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[clndr ↗](https://github.com/knownassurajit/clndr)** | Minimal monochrome widget-first calendar — life grid, milestones, Glance. | Kotlin | 0 |
 | **[void ↗](https://github.com/knownassurajit/void)** | Radically minimalist text-based Android launcher to cut digital noise. | Kotlin | 0 |
 | **[impstr ↗](https://play.google.com/store/apps/details?id=com.game.impstr)** | Offline pass-and-play social deduction party game (Stealth Mode). | Kotlin | 0 |
 | **[dvide ↗](https://github.com/knownassurajit/dvide)** | Cyclewise — salary-cycle personal finance tracker (on-device). | Kotlin | 0 |
 | **[tunr ↗](https://github.com/knownassurajit/tunr)** | — | Kotlin | 0 |
-| **[clndr ↗](https://github.com/knownassurajit/clndr)** | Minimal monochrome widget-first calendar — life grid, milestones, Glance. | Kotlin | 0 |
 | **[rebyld ↗](https://github.com/knownassurajit/rebyld)** | Personal performance PWA — nutrition, workouts, hydration, recovery. | HTML | 0 |
 | **[limit-order-book ↗](https://github.com/knownassurajit/limit-order-book)** | Limit order book engine with matching and quantity checks. | C++ | 3 |
 | **[calculator-application ↗](https://github.com/knownassurajit/calculator-application)** | High-performance calculator written in C++. | C++ | 1 |
@@ -145,11 +145,11 @@ Recent activity, refreshed every 12 hours via the GitHub API:
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 31, 2026</b> &nbsp;Pushed to <code>develop</code> on <b>void</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/void'>repo</a></li>
-  <li><b>Dec 29, 2026</b> &nbsp;Deleted branch in <b>void</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/void'>repo</a></li>
-  <li><b>Dec 29, 2026</b> &nbsp;Pushed to <code>dependabot/github_actions/actions/dependency-review-action-5.0.1</code> on <b>void</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/void'>repo</a></li>
-  <li><b>Dec 29, 2026</b> &nbsp;Pushed to <code>develop</code> on <b>void</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/void'>repo</a></li>
-  <li><b>Dec 29, 2026</b> &nbsp;Pushed to <code>dependabot/github_actions/actions/dependency-review-action-5.0.1</code> on <b>void</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/void'>repo</a></li>
+  <li><b>Dec 27, 2026</b> &nbsp;Assigned pull request #39 in <b>clndr</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/clndr'>repo</a></li>
+  <li><b>Oct 08, 2026</b> &nbsp;Assigned pull request #38 in <b>clndr</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/clndr'>repo</a></li>
+  <li><b>Oct 08, 2026</b> &nbsp;Assigned pull request #37 in <b>clndr</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/clndr'>repo</a></li>
+  <li><b>Oct 08, 2026</b> &nbsp;Assigned pull request #36 in <b>clndr</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/clndr'>repo</a></li>
+  <li><b>Oct 08, 2026</b> &nbsp;Assigned pull request #35 in <b>clndr</b> &nbsp;&middot;&nbsp; <a href='https://github.com/knownassurajit/clndr'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
